@@ -1,24 +1,31 @@
-html, body {
-    max-width: 100%;
-    overflow-x: hidden;
-    overflow-y: hidden;
-    font-family: sans-serif;
-}
-h2 { text-align: left; }
-h5 { text-align: center; }
-.center{
-    height: 100vh;
+body {
+    margin: 0;              /* the default 8px margin breaks exact centering */
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-}
-.fixedTextPosition{
-    text-align: left;
-    align-items: left;
+    font-family: sans-serif;
 }
 
-.grid-container {
-    display: grid;
-    grid-template-columns: auto auto;
-    width: auto;
+body {
+    background: white;
+    color: black;
+}
+
+body.dark {
+    background: black;
+    color: white;
+}
+
+#age {
+    display: flex;
+    align-items: baseline;  /* bottom-aligns the digits */
+    font-size: 6rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums; /* stops jitter while counting */
+}
+
+#fraction {
+    font-size: 0.6em;       /* 60% of the year's size */
+    margin-left: -0.2em;
 }

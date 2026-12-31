@@ -17,8 +17,15 @@ function updateTime() {
     const years = year - birthday.getFullYear();
     const fraction = (now - last) / (next - last);
 
-    yearsEl.innerHTML = "<h2>" + years.toString() + "</h2>";
-    fractionEl.innerHTML = "<h5>" + fraction.toFixed(8).substring(1) + "</h5>";
+    document.getElementById("years").textContent = years.toString();
+    document.getElementById("fraction").textContent = fraction.toFixed(8).substring(1);
 }
+
+document.addEventListener("keydown", (e) => {
+    if (e.code === "Space" && !e.repeat) {
+        e.preventDefault();
+        document.body.classList.toggle("dark");
+    }
+});
 
 setInterval(updateTime, 100)
