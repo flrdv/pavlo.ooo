@@ -4,6 +4,8 @@ html, body {
     overflow-y: hidden;
     font-family: sans-serif;
 }
+h2 { text-align: left; }
+h5 { text-align: center; }
 .center{
     height: 100vh;
     display: flex;
